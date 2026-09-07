@@ -18,11 +18,6 @@ const chooseDream = (id?: string) => {
 };
 ```
 
-
-
-
-
-
 ### 1️⃣ `const chooseDream = (id?: string) => {`
 * `const chooseDream = (...) => { ... };` : chooseDream이라는 변수에 함수를 저장한다
 * `=>` : 화살표 함수(Arrow Function) 문법
